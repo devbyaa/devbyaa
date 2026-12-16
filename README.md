@@ -4,8 +4,7 @@
 
 <p align="center">
   <a href="https://aliasker.net"><img src="./assets/btn-web.svg" height="32" alt="aliasker.net" /></a>
-  <a href="mailto:hi@aliasker.net"><img src="./assets/btn-mail.svg" height="32" alt="hi@aliasker.net" /></a>
-  <a href="https://www.linkedin.com/in/devbyaa"><img src="./assets/btn-linkedin.svg" height="32" alt="LinkedIn" /></a>
+  <a href="mailto:selam@aliasker.net"><img src="./assets/btn-mail.svg" height="32" alt="selam@aliasker.net" /></a>
 </p>
 
 ##

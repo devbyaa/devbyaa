@@ -9,7 +9,7 @@
 
 ##
 
-<p align="center">My name is Ali Asker. I really enjoy learning new things, exploring different technologies, and bringing the ideas in my mind to life. I focus on web technologies, software development, and digital products. I enjoy finding my own solutions to the problems I encounter. For me, it’s not just about writing code; it’s about creating work that’s truly useful, reliable, and long-lasting. I don’t think I know everything; I’m always learning and continuing to improve myself.</p>
+<p align="center">I enjoy exploring new technologies and bringing my ideas to life. In the field of product development, I focus on creating useful, lasting solutions. I am constantly learning.</p>
 
 <p align="center"><b>Technology for humanity.<b></p>
 
